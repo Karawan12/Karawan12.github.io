@@ -124,12 +124,24 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 @media(max-width:560px){.navlinks a:not(.nav-cta){display:none}.hero{padding:62px 0}.hero-visual{min-height:300px}.cube-stage{transform:scale(.78)}.gallery-grid{grid-template-columns:1fr}.certificate-modal{padding:10px}.certificate-modal-panel{padding:17px}.modal-document{min-height:390px}.hero-meta{gap:18px}}
 @media(prefers-reduced-motion:reduce){.cube-stage,.certificate-modal-panel{animation:none!important}}
 
+
+/* Final hero portrait treatment */
+.hero-visual.portrait-visual{min-height:520px;display:flex;align-items:center;justify-content:center;position:relative;background:transparent;border:0;box-shadow:none;overflow:visible}
+.hero-visual.portrait-visual:before{content:"";position:absolute;width:min(420px,85%);aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:radial-gradient(circle,rgba(255,255,255,.055),transparent 68%);display:block}
+.hero-visual.portrait-visual:after{content:"";position:absolute;width:min(460px,92%);aspect-ratio:1;border-radius:50%;border:1px dashed rgba(255,255,255,.12);display:block;animation:orbitSpin 48s linear infinite}
+.portrait-frame{width:min(350px,72vw);aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;z-index:2;border:1px solid rgba(255,255,255,.35);box-shadow:0 24px 80px rgba(0,0,0,.65),0 0 45px rgba(255,255,255,.055);background:#111}
+.portrait-frame .portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:50%;animation:none;filter:saturate(.82);transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .7s}
+.portrait-frame:hover .portrait{transform:scale(1.055);filter:saturate(1)}
+.portrait-visual .visual-foot{bottom:8px;right:50%;transform:translateX(50%);white-space:nowrap;z-index:3}
+@media(max-width:850px){.hero-visual.portrait-visual{min-height:400px}.portrait-frame{width:min(300px,70vw)}}
+@media(max-width:560px){.hero-visual.portrait-visual{min-height:340px}.portrait-frame{width:min(260px,72vw)}}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
 <a class="brand" href="#home">HK<span>.</span></a>
-<nav class="navlinks" aria-label="Main navigation"><a href="#profile">About</a><a href="#work">Work</a><a href="#journey">Experience</a><a href="#certificate-gallery">Certificates</a><a href="#contact">Contact</a><a class="nav-cta" href="#resume">Resume</a></nav>
+<nav class="navlinks" aria-label="Main navigation"><a href="#profile">About</a><a href="#work">Work</a><a href="#journey">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a><a class="nav-cta" href="#resume">Resume</a></nav>
 </div></header>
 <main>
 <section class="wrap hero" id="home">
@@ -145,7 +157,7 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 <div class="meta-item"><strong>Cisco Academy</strong><span class="meta-label">Instructor</span></div>
 </div>
 </div>
-<div class="hero-visual reveal" aria-label="Abstract geometric cube artwork"><div class="cube-stage"><div class="cube-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-foot">CLOUD / SYSTEMS / NETWORKS</span></div>
+<div class="hero-visual reveal portrait-visual" aria-label="Portrait of Houssam Karawan"><div class="portrait-frame"><img class="portrait" src="assets/IMG_2898.jpg" alt="Houssam Karawan"></div><span class="visual-foot">CLOUD / SYSTEMS / NETWORKS</span></div>
 </section>
 
 <section class="section" id="profile"><div class="wrap">
@@ -208,37 +220,6 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 </div></section>
 
 
-<section class="section" id="certificate-gallery"><div class="wrap">
-<div class="section-head"><div><div class="eyebrow">05 / Certificate gallery</div><h2>Credentials on display.</h2></div><p>Explore individual certificates. Select a credential to open its enlarged detail view.</p></div>
-<div class="gallery-grid">
-<button class="certificate-tile" type="button" data-open-certificate="ccna">
-<span class="tile-top"><span class="tile-logo">CISCO</span><span class="tile-index">01 / PROFESSIONAL</span></span>
-<span class="tile-title">CCNA: Enterprise Networking, Security, and Automation</span>
-<span class="tile-meta">Cisco Networking Academy · 16 Dec 2026</span>
-<span class="tile-action">View certificate details <b>↗</b></span>
-</button>
-</div>
-</div></section>
-<div class="certificate-modal" id="certificate-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certificate-modal-title">
-<div class="certificate-modal-backdrop" data-close-certificate></div>
-<div class="certificate-modal-panel">
-<button class="modal-close" type="button" aria-label="Close certificate" data-close-certificate>×</button>
-<div class="modal-kicker">CISCO NETWORKING ACADEMY · CERTIFICATE 01</div>
-<div class="modal-document">
-<div class="modal-doc-brand">CISCO <span>NETWORKING ACADEMY</span></div>
-<div class="modal-doc-rule"></div>
-<div class="modal-doc-label">THIS CERTIFICATE IS AWARDED TO</div>
-<div class="modal-doc-name">HOUSSAM KARAWAN</div>
-<div class="modal-doc-label">FOR SUCCESSFULLY COMPLETING</div>
-<h3 id="certificate-modal-title">CCNA: Enterprise Networking, Security, and Automation</h3>
-<p class="modal-doc-copy">Offered by The Open University Cisco ITC through the Cisco Networking Academy program.</p>
-<div class="modal-doc-footer"><span><b>Andrew Smith</b><small>Instructor</small></span><span><b>16 Dec 2026</b><small>Completion Date</small></span></div>
-<div class="modal-doc-id">CERTIFICATE ID · b4bb1629-ec50-4bea-901d-b5ab2d12cbcb</div>
-</div>
-<p class="modal-disclaimer">Enlarged digital preview of the certificate details. The original PDF scan is not embedded in this preview.</p>
-</div>
-</div>
-
 <section class="section" id="journey"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">06 / Education & experience</div><h2>A foundation built<br>step by step.</h2></div><p>Academic training, professional experience and an ongoing focus on cloud and infrastructure engineering.</p></div>
 <div class="journey">
@@ -271,12 +252,6 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 <footer class="wrap footer"><span>© 2026 Houssam Karawan</span><span>Cloud · Infrastructure · Systems · Networks</span></footer>
 <script>
 (() => {
- const modal = document.getElementById('certificate-modal');
- const openCertificate = () => { modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
- const closeCertificate = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
- document.querySelectorAll('[data-open-certificate]').forEach(button => button.addEventListener('click',openCertificate));
- document.querySelectorAll('[data-close-certificate]').forEach(button => button.addEventListener('click',closeCertificate));
- document.addEventListener('keydown',event => { if(event.key==='Escape' && modal.classList.contains('open')) closeCertificate(); });
  const animated = document.querySelectorAll('.section-head,.summary,.value-card,.skill,.project,.cert-intro,.credential,.progress-cert,.journey-item,.resume-card,.contact-panel');
  animated.forEach(node => node.classList.add('reveal'));
  const nodes = document.querySelectorAll('.reveal');
