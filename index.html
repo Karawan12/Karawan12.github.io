@@ -74,12 +74,62 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 @media(max-width:850px){.hero{min-height:0}.hero-visual{min-height:390px}.contact-panel{display:grid;grid-template-columns:1fr}.contact-links{min-width:0}.progress-cert-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.hero-visual{min-height:320px}.portrait{width:155px;height:195px}.progress-cert-grid{grid-template-columns:1fr}.progress-cert{min-height:0}.contact-panel{padding:25px}.contact-links{width:100%}.contact-link strong{font-size:9px}}
 
+
+/* Monochrome editorial redesign */
+:root{--bg:#000;--surface:#090909;--surface2:#111;--line:rgba(255,255,255,.13);--text:#f5f5f5;--muted:#888;--blue:#d7d7d7;--cyan:#aaa;--blue-soft:rgba(255,255,255,.055);--max:1480px}
+html{scroll-padding-top:82px}body{background:#000!important;background-image:none!important;color:#f4f4f4}
+body:before,.hero:before{display:none!important}
+.topbar{background:rgba(0,0,0,.88);border-bottom:1px solid #202020;backdrop-filter:blur(18px)}
+.nav{height:78px}.brand{font-size:20px;letter-spacing:-.04em}.brand span{color:#777}
+.navlinks{gap:30px}.navlinks a{font:500 13px Manrope,sans-serif;letter-spacing:0;text-transform:none;color:#bdbdbd}.navlinks a:hover{color:#fff}.navlinks .nav-cta{border:1px solid #555;border-radius:40px;padding:10px 24px;color:#eee}
+.hero{min-height:760px;grid-template-columns:1.12fr .88fr;gap:5vw;padding:86px 0 100px}
+.hero .eyebrow{color:#8f8f8f;font-size:11px;letter-spacing:.12em}.hero .eyebrow:before{background:#777}
+h1{font-size:clamp(76px,10vw,142px);line-height:.98;letter-spacing:-.085em;font-weight:600;text-shadow:none;margin:30px 0 26px}
+h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:500;letter-spacing:0}.hero-copy{font-size:15px;color:#8d8d8d;max-width:650px}
+.hero-actions{margin-top:38px}.btn{border:1px solid #555;border-radius:40px;padding:14px 26px;font-size:13px;background:transparent;color:#eee}.btn.primary{background:#f0f0f0;color:#080808;border-color:#f0f0f0;box-shadow:none}.btn:hover{border-color:#fff;background:#fff;color:#050505;transform:translateY(-2px)}
+.hero-meta{gap:35px}.meta-item strong{font-size:13px}.meta-label{color:#777}
+.hero-visual{min-height:520px;border:0;background:#000;overflow:visible;box-shadow:none}.hero-visual:before{display:none}.hero-visual:after{width:380px;height:380px;border-color:#151515}
+.cube-stage{position:relative;z-index:2;perspective:900px;width:340px;height:340px;display:grid;place-items:center;animation:cubeFloat 7s ease-in-out infinite}
+.cube-grid{width:300px;height:300px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;transform:rotateX(55deg) rotateZ(45deg);transform-style:preserve-3d}
+.cube-grid i{display:block;background:linear-gradient(145deg,#202020,#050505);border:1px solid #303030;box-shadow:8px 10px 0 #090909,0 0 22px rgba(255,255,255,.025);min-height:90px;position:relative}
+.cube-grid i:nth-child(2),.cube-grid i:nth-child(4),.cube-grid i:nth-child(6),.cube-grid i:nth-child(8){background:linear-gradient(145deg,#343434,#101010)}
+.cube-grid i:nth-child(5){background:linear-gradient(145deg,#080808,#222)}
+.visual-foot{font:9px "DM Mono",monospace;color:#666;letter-spacing:.2em;bottom:-24px;right:0}
+@keyframes cubeFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(2deg)}}
+.section{border-top:1px solid #1b1b1b}.section-head h2{font-weight:600}.section-head>p,.summary,.project p,.credential p,.journey-item p,.cert-intro p{color:#898989}
+.value-card,.skill,.project,.credential,.progress-cert,.resume-card{background:#080808;border:1px solid #202020;box-shadow:none;border-radius:2px}
+.skill:hover,.project:hover,.credential:hover,.progress-cert:hover,.value-card:hover{border-color:#666;box-shadow:0 14px 38px rgba(255,255,255,.035)}
+.skill-icon{background:#101010;border:1px solid #292929;color:#ddd}.tag{border-color:#303030;color:#aaa}
+.project-visual{background:linear-gradient(135deg,#151515,#050505)}.project-visual:after{border-color:#333}
+.project-outcome{background:#111;border-color:#aaa;color:#ddd}
+.cert-intro{background:#090909;border-color:#252525}.cert-intro .cert-count,.cert-group h3,.project-type,.issuer{color:#b5b5b5}
+.credential.featured,.progress-cert{background:#080808;border-color:#303030}.cert-status,.cert-status.progress{color:#ccc;border-color:#444;background:transparent}
+.progress-track{background:#222}.progress-track span{background:linear-gradient(90deg,#777,#eee)}
+.contact-panel{background:#080808;border-color:#292929;box-shadow:none}.contact-panel:after{border-color:#222}
+.contact-link{background:#050505;border-color:#292929!important}.contact-link:hover{background:#121212;border-color:#666!important}
+.contact-availability i{background:#aaa;box-shadow:0 0 10px #777}
+.reveal{transform:translateY(18px)}.reveal.visible{transform:none}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.certificate-tile{appearance:none;text-align:left;cursor:pointer;color:#f5f5f5;background:linear-gradient(145deg,#101010,#050505);border:1px solid #333;padding:25px;min-height:240px;display:flex;flex-direction:column;gap:18px;transition:transform .3s,border-color .3s,background .3s}
+.certificate-tile:hover{transform:translateY(-5px);border-color:#888;background:#111}
+.tile-top{display:flex;justify-content:space-between;align-items:center}.tile-logo{font-size:16px;font-weight:800;letter-spacing:.1em;color:#eee}.tile-index,.tile-meta,.tile-action{font:9px "DM Mono",monospace;letter-spacing:.08em;color:#888}.tile-title{font-size:18px;line-height:1.5;font-weight:600;max-width:360px}.tile-meta{margin-top:auto}.tile-action{display:flex;justify-content:space-between;color:#ddd;border-top:1px solid #292929;padding-top:13px}.tile-action b{font-size:16px}
+.certificate-modal{display:none;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;padding:24px}.certificate-modal.open{display:flex}.certificate-modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(10px)}
+.certificate-modal-panel{position:relative;z-index:1;width:min(820px,100%);max-height:90vh;overflow:auto;padding:25px;background:#090909;border:1px solid #383838;box-shadow:0 30px 100px #000;animation:modalIn .3s ease both}
+@keyframes modalIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.modal-close{position:absolute;right:18px;top:12px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}.modal-kicker{font:9px "DM Mono",monospace;color:#888;letter-spacing:.16em;margin:8px 40px 22px 0}
+.modal-document{background:linear-gradient(145deg,#f7f7f5,#e7e7e4);color:#171717;padding:clamp(24px,6vw,64px);text-align:center;min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:8px double #c2c2c2}
+.modal-doc-brand{font-size:21px;font-weight:800;letter-spacing:.12em}.modal-doc-brand span{display:block;font-size:8px;letter-spacing:.25em;font-weight:500;margin-top:5px}
+.modal-doc-rule{height:1px;width:100%;background:#aaa;margin:23px 0 30px}.modal-doc-label{font:9px "DM Mono",monospace;letter-spacing:.16em;color:#555}.modal-doc-name{font-size:clamp(24px,5vw,38px);font-weight:700;letter-spacing:.04em;margin:13px 0 24px}.modal-document h3{font:600 clamp(17px,3vw,24px) Manrope,sans-serif;line-height:1.4;max-width:560px;margin:12px 0}.modal-doc-copy{font-size:11px;color:#555;max-width:500px}.modal-doc-footer{width:100%;display:flex;justify-content:space-between;text-align:left;margin-top:35px;padding-top:16px;border-top:1px solid #bbb}.modal-doc-footer span:last-child{text-align:right}.modal-doc-footer b,.modal-doc-footer small{display:block;font-size:10px}.modal-doc-footer small{font-size:8px;color:#666;margin-top:3px}.modal-doc-id{font:8px "DM Mono",monospace;color:#666;margin-top:24px;letter-spacing:.08em}.modal-disclaimer{font-size:9px;color:#777;margin:13px 0 0}
+@media(max-width:850px){.hero{grid-template-columns:1fr;min-height:0}.hero-visual{min-height:380px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:15px}.navlinks a{font-size:11px}}
+@media(max-width:560px){.navlinks a:not(.nav-cta){display:none}.hero{padding:62px 0}.hero-visual{min-height:300px}.cube-stage{transform:scale(.78)}.gallery-grid{grid-template-columns:1fr}.certificate-modal{padding:10px}.certificate-modal-panel{padding:17px}.modal-document{min-height:390px}.hero-meta{gap:18px}}
+@media(prefers-reduced-motion:reduce){.cube-stage,.certificate-modal-panel{animation:none!important}}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
 <a class="brand" href="#home">HK<span>.</span></a>
-<nav class="navlinks" aria-label="Main navigation"><a href="#profile">Profile</a><a href="#expertise">Expertise</a><a href="#work">Projects</a><a href="#credentials">Credentials</a><a href="#journey">Journey</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav>
+<nav class="navlinks" aria-label="Main navigation"><a href="#profile">About</a><a href="#work">Work</a><a href="#journey">Experience</a><a href="#credentials">Certificates</a><a href="#contact">Contact</a><a class="nav-cta" href="#resume">Resume</a></nav>
 </div></header>
 <main>
 <section class="wrap hero" id="home">
@@ -88,19 +138,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 <h1>Houssam<br><span class="accent">Karawan.</span></h1>
 <div class="hero-subtitle">Cloud & Infrastructure | Systems & Networks</div>
 <p class="hero-copy">I build and improve the infrastructure behind reliable digital environments. My focus brings together systems engineering, enterprise networking, cloud technologies and practical automation, with cybersecurity as a core design principle.</p>
-<div class="hero-actions"><a class="btn primary" href="#work">Explore selected work ↗</a><a class="btn" href="mailto:houssamkarawan10@gmail.com">Contact me</a></div>
+<div class="hero-actions"><a class="btn primary" href="#work">View work ↗</a><a class="btn" href="#resume">Resume ↗</a></div>
 <div class="hero-meta">
 <div class="meta-item"><strong>CCNP Enterprise</strong><span class="meta-label">Cisco certified</span></div>
 <div class="meta-item"><strong>AWS Cloud</strong><span class="meta-label">Certified practitioner</span></div>
 <div class="meta-item"><strong>Cisco Academy</strong><span class="meta-label">Instructor</span></div>
 </div>
 </div>
-<div class="hero-visual reveal" aria-label="Portrait and technical disciplines">
-<div class="orbit"></div><div class="orbit two"></div>
-<img class="portrait" src="assets/IMG_2898.jpg" alt="Portrait of Houssam Karawan">
-<div class="visual-chip chip-a">SYSTEMS / AUTOMATION</div><div class="visual-chip chip-b">CLOUD / NETWORKS</div><div class="visual-chip chip-c">SECURITY BY DESIGN</div>
-<div class="visual-foot">ENGINEERING / OPERATIONS / CONTINUOUS LEARNING</div>
-</div>
+<div class="hero-visual reveal" aria-label="Abstract geometric cube artwork"><div class="cube-stage"><div class="cube-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-foot">CLOUD / SYSTEMS / NETWORKS</span></div>
 </section>
 
 <section class="section" id="profile"><div class="wrap">
@@ -162,6 +207,38 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 <p class="cert-note">Credential titles and statuses are presented by category to distinguish earned professional certifications, completed learning credentials and training currently in progress. Official credential verification links can be added where a public badge or verification URL is available.</p>
 </div></section>
 
+
+<section class="section" id="certificate-gallery"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">05 / Certificate gallery</div><h2>Credentials on display.</h2></div><p>Explore individual certificates. Select a credential to open its enlarged detail view.</p></div>
+<div class="gallery-grid">
+<button class="certificate-tile" type="button" data-open-certificate="ccna">
+<span class="tile-top"><span class="tile-logo">CISCO</span><span class="tile-index">01 / PROFESSIONAL</span></span>
+<span class="tile-title">CCNA: Enterprise Networking, Security, and Automation</span>
+<span class="tile-meta">Cisco Networking Academy · 16 Dec 2026</span>
+<span class="tile-action">View certificate details <b>↗</b></span>
+</button>
+</div>
+</div></section>
+<div class="certificate-modal" id="certificate-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certificate-modal-title">
+<div class="certificate-modal-backdrop" data-close-certificate></div>
+<div class="certificate-modal-panel">
+<button class="modal-close" type="button" aria-label="Close certificate" data-close-certificate>×</button>
+<div class="modal-kicker">CISCO NETWORKING ACADEMY · CERTIFICATE 01</div>
+<div class="modal-document">
+<div class="modal-doc-brand">CISCO <span>NETWORKING ACADEMY</span></div>
+<div class="modal-doc-rule"></div>
+<div class="modal-doc-label">THIS CERTIFICATE IS AWARDED TO</div>
+<div class="modal-doc-name">HOUSSAM KARAWAN</div>
+<div class="modal-doc-label">FOR SUCCESSFULLY COMPLETING</div>
+<h3 id="certificate-modal-title">CCNA: Enterprise Networking, Security, and Automation</h3>
+<p class="modal-doc-copy">Offered by The Open University Cisco ITC through the Cisco Networking Academy program.</p>
+<div class="modal-doc-footer"><span><b>Andrew Smith</b><small>Instructor</small></span><span><b>16 Dec 2026</b><small>Completion Date</small></span></div>
+<div class="modal-doc-id">CERTIFICATE ID · b4bb1629-ec50-4bea-901d-b5ab2d12cbcb</div>
+</div>
+<p class="modal-disclaimer">Enlarged digital preview of the certificate details. The original PDF scan is not embedded in this preview.</p>
+</div>
+</div>
+
 <section class="section" id="journey"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">05 / Education & experience</div><h2>A foundation built<br>step by step.</h2></div><p>Academic training, professional experience and an ongoing focus on cloud and infrastructure engineering.</p></div>
 <div class="journey">
@@ -194,6 +271,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offse
 <footer class="wrap footer"><span>© 2026 Houssam Karawan</span><span>Cloud · Infrastructure · Systems · Networks</span></footer>
 <script>
 (() => {
+ const modal = document.getElementById('certificate-modal');
+ const openCertificate = () => { modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
+ const closeCertificate = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
+ document.querySelectorAll('[data-open-certificate]').forEach(button => button.addEventListener('click',openCertificate));
+ document.querySelectorAll('[data-close-certificate]').forEach(button => button.addEventListener('click',closeCertificate));
+ document.addEventListener('keydown',event => { if(event.key==='Escape' && modal.classList.contains('open')) closeCertificate(); });
  const animated = document.querySelectorAll('.section-head,.summary,.value-card,.skill,.project,.cert-intro,.credential,.progress-cert,.journey-item,.resume-card,.contact-panel');
  animated.forEach(node => node.classList.add('reveal'));
  const nodes = document.querySelectorAll('.reveal');
