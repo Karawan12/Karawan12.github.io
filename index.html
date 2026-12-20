@@ -136,6 +136,16 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 @media(max-width:850px){.hero-visual.portrait-visual{min-height:400px}.portrait-frame{width:min(300px,70vw)}}
 @media(max-width:560px){.hero-visual.portrait-visual{min-height:340px}.portrait-frame{width:min(260px,72vw)}}
 
+
+/* Ensure the original profile portrait sits beside the hero name */
+.hero{display:grid!important;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr)!important;align-items:center!important;gap:clamp(28px,5vw,72px)!important}
+.hero>div:first-child{min-width:0;position:relative;z-index:2}
+.hero-visual.portrait-visual{width:100%!important;min-width:0!important;min-height:460px!important;display:flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:center!important;overflow:visible!important;position:relative!important}
+.portrait-frame{display:block!important;flex:0 0 auto!important;width:clamp(250px,29vw,360px)!important;height:auto!important;aspect-ratio:1/1!important;visibility:visible!important;opacity:1!important}
+.portrait-frame img.portrait{display:block!important;width:100%!important;height:100%!important;visibility:visible!important;opacity:1!important;object-fit:cover!important;object-position:center 28%!important}
+@media(max-width:850px){.hero{grid-template-columns:1fr!important}.hero-visual.portrait-visual{min-height:380px!important}.portrait-frame{width:min(300px,72vw)!important}}
+@media(max-width:560px){.hero-visual.portrait-visual{min-height:320px!important}.portrait-frame{width:min(260px,72vw)!important}}
+
 </style>
 </head>
 <body>
@@ -157,7 +167,7 @@ h1 .accent{color:#555}.hero-subtitle{font-size:14px;color:#a5a5a5;font-weight:50
 <div class="meta-item"><strong>Cisco Academy</strong><span class="meta-label">Instructor</span></div>
 </div>
 </div>
-<div class="hero-visual reveal portrait-visual" aria-label="Portrait of Houssam Karawan"><div class="portrait-frame"><img class="portrait" src="assets/photo.jpeg" alt="Houssam Karawan"></div><span class="visual-foot">CLOUD / SYSTEMS / NETWORKS</span></div>
+<div class="hero-visual reveal portrait-visual" aria-label="Portrait of Houssam Karawan"><div class="portrait-frame"><img class="portrait" src="assets/IMG_2898.jpg?v=2" alt="Houssam Karawan"></div><span class="visual-foot">CLOUD / SYSTEMS / NETWORKS</span></div>
 </section>
 
 <section class="section" id="profile"><div class="wrap">
