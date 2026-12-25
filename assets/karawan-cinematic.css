@@ -522,3 +522,74 @@ body{font-size:16px;line-height:1.72}
  .hero h1{font-size:clamp(2.55rem,10.5vw,3.7rem)}
  .section-heading h2,.intro-layout h2,.resume-copy h2,.contact-layout h2{font-size:clamp(1.9rem,8vw,2.45rem)}
 }
+
+
+/* Signature hero introduction: refined luxury welcome */
+.hero-copy{position:relative}
+.hero-welcome{
+ display:inline-flex;
+ align-items:center;
+ gap:11px;
+ margin:0 0 24px;
+ color:#e6c98f;
+ font-size:.72rem;
+ font-weight:750;
+ letter-spacing:.2em;
+ text-transform:uppercase;
+}
+.welcome-star{
+ display:inline-grid;
+ place-items:center;
+ width:25px;height:25px;
+ border:1px solid rgba(230,201,143,.42);
+ border-radius:50%;
+ color:#e6c98f;
+ font-size:.85rem;
+ box-shadow:0 0 20px rgba(230,201,143,.08);
+}
+.welcome-line{
+ display:inline-block;
+ width:clamp(28px,4vw,58px);
+ height:1px;
+ background:linear-gradient(90deg,rgba(230,201,143,.75),transparent);
+}
+.hero-copy>.eyebrow{
+ display:flex;
+ align-items:center;
+ gap:9px;
+ margin-bottom:17px;
+ font-size:.69rem;
+ font-weight:650;
+ letter-spacing:.16em;
+ color:#9eb1bf;
+}
+.hero-index{
+ margin:0 0 18px;
+ color:#718797;
+ font-size:.67rem;
+ font-weight:650;
+ letter-spacing:.16em;
+}
+.hero-index span{color:#e6c98f;padding:0 5px}
+.hero h1{
+ margin-top:0;
+ font-size:clamp(2.75rem,5.25vw,4.55rem);
+ line-height:1.08;
+ font-weight:780;
+ letter-spacing:-.045em;
+ color:#f0f3f5;
+ text-shadow:0 8px 38px rgba(0,0,0,.22);
+}
+.hero h1 em{
+ color:#e6c98f;
+ font-style:normal;
+ font-weight:800;
+ text-shadow:0 0 32px rgba(230,201,143,.1);
+}
+.hero h1 .period{color:#8bd9e5}
+@media(max-width:700px){
+ .hero-welcome{margin-bottom:19px;font-size:.64rem;letter-spacing:.16em}
+ .hero-copy>.eyebrow{font-size:.61rem;letter-spacing:.12em}
+ .hero-index{font-size:.61rem}
+ .hero h1{font-size:clamp(2.5rem,10vw,3.55rem)}
+}
