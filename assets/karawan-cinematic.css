@@ -280,3 +280,108 @@ html,body{background:var(--paper);color:var(--ink)}
 .wordmark:hover{opacity:.88}
 @media(max-width:900px){.wordmark img{width:176px;max-height:58px}}
 @media(max-width:700px){.topbar{height:70px}.wordmark img{width:154px;max-height:54px}}
+
+
+
+/* Midnight luxury palette to complement the KARAWAN metallic identity */
+:root{
+ --paper:#090f18;
+ --ink:#e8edf2;
+ --muted:#9aa9b8;
+ --line:rgba(180,199,215,.15);
+ --blue:#72d5e5;
+ --blue-soft:#142936;
+ --orange:#7cb8c8;
+ --navy:#050a11;
+}
+html,body{background:#090f18;color:#e8edf2}
+body{background:linear-gradient(180deg,#080e17 0%,#0b1420 48%,#080e17 100%)}
+::selection{background:#72d5e5;color:#07111d}
+.topbar{background:rgba(7,13,22,.9);border-bottom-color:rgba(180,199,215,.14)}
+.wordmark img{filter:drop-shadow(0 4px 14px rgba(114,213,229,.08))}
+.main-nav a{color:#aab7c4}
+.main-nav a:hover{color:#9ce5ef}
+.main-nav .nav-contact{background:#d5e0e8;color:#0a111b;border-color:#d5e0e8}
+.main-nav .nav-contact:hover{background:#72d5e5;color:#07111d;border-color:#72d5e5}
+.menu-toggle span{background:#dce5ec}
+.hero{background:transparent;border-bottom-color:var(--line)}
+.hero-grid{opacity:.32;background-image:linear-gradient(rgba(114,213,229,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(114,213,229,.07) 1px,transparent 1px)}
+.eyebrow,.section-kicker,.principles article>span,.focus-no,.work-meta,.experience-company,.experience-date span,.subgroup-title,.mini-credentials article>span,.progress-brand,.credential-bottom b,.education-year,.education-status{color:#83cbd8}
+.hero h1,.intro-layout h2,.section-heading h2,.resume-copy h2,.contact-layout h2{color:#edf2f6}
+.hero h1 em,.section-heading h2 em,.intro-layout h2 em,.resume-copy h2 em{color:#8bd5e1}
+.hero-intro,.intro-text p,.principles p,.section-heading>p,.focus-card p,.work-content p,.experience-main p,.credential-card p,.progress-credential p,.resume-copy>p,.education-list p{color:#a5b3c1}
+.period,.live-dot,.hero-scroll span{color:#72d5e5}
+.live-dot{background:#72d5e5;box-shadow:0 0 14px rgba(114,213,229,.55)}
+.round-link{background:#dce6ed;color:#09111b}
+.round-link:hover{background:#72d5e5;color:#07111d}
+.hero-stats strong{color:#e8edf2}
+.hero-stats span{color:#92a3b2}
+.portrait-frame{background:#101d2a;border-color:#c2d0da;box-shadow:0 24px 70px rgba(0,0,0,.42),0 0 0 1px rgba(114,213,229,.12)}
+.portrait-frame:before{border-color:rgba(220,237,244,.3)}
+.portrait-frame img{filter:saturate(.82) contrast(1.06)}
+.portrait-stamp{background:#132a38;color:#c5f1f5;border:1px solid rgba(114,213,229,.32);box-shadow:0 8px 30px rgba(0,0,0,.3)}
+.section-kicker>span{background:#132633;border-color:rgba(114,213,229,.2);color:#9ce5ef;box-shadow:none}
+.direction-note{background:#101f2b;border-left-color:#72d5e5}
+.direction-note strong{color:#bcecf1}
+.direction-note small{color:#a4b4c1}
+.principles,.education-list,.experience-stack{border-color:var(--line)}
+.principles article,.education-list article{border-color:var(--line)}
+.focus-section,.skills-section{background:transparent}
+.focus-card,.work-card,.credential-card,.mini-credentials article,.progress-credential,.resume-links a,.skills-card{
+ background:linear-gradient(145deg,#111d2a 0%,#0d1722 100%);
+ border-color:rgba(180,199,215,.16);
+ box-shadow:0 14px 38px rgba(0,0,0,.16)
+}
+.focus-card:hover,.work-card:hover,.credential-card:hover,.resume-links a:hover,.skills-card:hover{border-color:rgba(114,213,229,.5);box-shadow:0 18px 42px rgba(0,0,0,.28)}
+.focus-card:after{border-color:rgba(114,213,229,.12)}
+.focus-symbol,.skills-icon{background:#172d3a;color:#8bd9e5}
+.chip-list span,.skills-tags span{color:#c2d0da;border-color:rgba(180,199,215,.2);background:#14212d}
+.skills-tags span:nth-child(3n+2){border-color:rgba(114,213,229,.22);background:#142936}
+.skills-card h3,.work-content h3,.focus-card h3,.experience-main h3,.credential-card h3,.progress-credential h3{color:#edf2f6}
+.skills-card p,.skills-footnote{color:#9eafbd}
+.work-section,.credentials-section{background:#0d1722}
+.work-card{border-color:rgba(180,199,215,.16)}
+.work-art{background:#132331}
+.art-network{background:radial-gradient(circle at 50% 50%,rgba(114,213,229,.14),transparent 48%),linear-gradient(145deg,#152735,#0e1a27)}
+.network-lines{border-color:rgba(114,213,229,.34)}
+.network-lines:before,.network-lines:after{border-color:rgba(114,213,229,.22)}
+.network-lines i{background:#72d5e5;box-shadow:0 0 0 5px rgba(114,213,229,.1)}
+.network-lines b,.cloud-mark b{color:#a5e7ee}
+.art-windows{background:linear-gradient(145deg,#172b3a,#101c29)}
+.window-mark i{background:rgba(114,213,229,.72)}
+.art-linux{background:linear-gradient(145deg,#132b2b,#10211f)}
+.art-cloud{background:radial-gradient(circle at 50% 55%,rgba(114,213,229,.12),transparent 45%),linear-gradient(145deg,#142a34,#101d29)}
+.cloud-mark{border-color:rgba(114,213,229,.45)}
+.cloud-mark:before,.cloud-mark:after{border-color:rgba(114,213,229,.3)}
+.cloud-mark i{background:#72d5e5}
+.work-result{border-left-color:#72d5e5;background:#13222e}
+.work-result strong,.experience-side strong{color:#e5edf2}
+.experience-card{border-color:rgba(180,199,215,.16)}
+.experience-card:hover{background:#101e2b}
+.company-logo{background:#f5f7f8;border-color:rgba(180,199,215,.25);box-shadow:0 5px 18px rgba(0,0,0,.25)}
+.dbsys-logo .dbsys-mark{background:#087ea4}
+.credential-feature{background:linear-gradient(135deg,#152b3a,#0b1520);border:1px solid rgba(114,213,229,.2)}
+.credential-overline{color:#9ce5ef}
+.credential-count strong{color:#a6e8ef}
+.credential-grid .credential-card{background:linear-gradient(145deg,#111d2a,#0d1722)}
+.credential-brand{color:#a9b8c5}
+.status-pill{border-color:rgba(114,213,229,.32);color:#9ce5ef;background:#132633}
+.education-list article:hover{background:#101e2b}
+.resume-links a{color:#dce6ed}
+.resume-links b,.contact-arrow{color:#9ce5ef}
+.contact-section{background:radial-gradient(circle at 80% 20%,#173143 0%,#0a1420 42%,#070d16 100%)}
+.contact-section .section-kicker{color:#9ce5ef}
+.contact-layout h2 em{color:#8bd9e5}
+.contact-orbit,.contact-orbit:before,.contact-orbit:after{border-color:rgba(114,213,229,.16)}
+.contact-icon{color:#b7eaf0}
+.email-card .contact-icon{background:#173b49}
+.message-form-heading>span{color:#9ce5ef}
+.message-form label,.message-form-heading{color:#dce6ed}
+.message-form input,.message-form textarea{background:#101d29;color:#edf2f6;border-color:rgba(180,199,215,.2)}
+.message-form input::placeholder,.message-form textarea::placeholder{color:#7f91a1}
+.message-form button{background:#dce6ed;color:#09111b}
+.message-form button:hover{background:#72d5e5;color:#07111d}
+.message-form input:focus,.message-form textarea:focus{border-color:#72d5e5}
+.site-footer{background:#070d16;color:#8293a2;border-top:1px solid rgba(180,199,215,.12)}
+.site-footer>a:last-child{color:#9ce5ef}
+@media(max-width:700px){.main-nav{background:#0a1420;border-bottom-color:rgba(180,199,215,.14)}}
