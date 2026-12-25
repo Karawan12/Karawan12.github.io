@@ -625,3 +625,89 @@ body{font-size:16px;line-height:1.72}
  color:#e6c98f;
  text-shadow:0 0 22px rgba(230,201,143,.13);
 }
+
+
+/* Cinematic opening sequence: a calm, premium first impression */
+@keyframes karawan-rise-in{
+ from{opacity:0;transform:translate3d(0,24px,0);filter:blur(7px)}
+ to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+}
+@keyframes karawan-portrait-reveal{
+ from{opacity:0;transform:translate3d(34px,10px,0) scale(.965);clip-path:inset(8% 0 0 0)}
+ to{opacity:1;transform:translate3d(0,0,0) scale(1);clip-path:inset(0 0 0 0)}
+}
+@keyframes karawan-soft-float{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-9px)}
+}
+@keyframes karawan-grid-drift{
+ from{transform:translate3d(0,0,0);opacity:.42}
+ to{transform:translate3d(12px,-9px,0);opacity:.72}
+}
+@keyframes karawan-glow-breathe{
+ 0%,100%{box-shadow:0 18px 65px rgba(0,0,0,.28),0 0 0 rgba(230,201,143,0)}
+ 50%{box-shadow:0 22px 75px rgba(0,0,0,.3),0 0 34px rgba(230,201,143,.12)}
+}
+.hero .hero-copy>.eyebrow,
+.hero .hero-index,
+.hero .hero-copy h1,
+.hero .hero-tagline,
+.hero .hero-bottom,
+.hero .hero-stats{
+ opacity:0;
+ animation:karawan-rise-in .85s cubic-bezier(.2,.72,.25,1) forwards;
+}
+.hero .hero-copy>.eyebrow{animation-delay:.12s}
+.hero .hero-index{animation-delay:.24s}
+.hero .hero-copy h1{animation-delay:.38s}
+.hero .hero-tagline{animation-delay:.53s}
+.hero .hero-bottom{animation-delay:.68s}
+.hero .hero-stats{animation-delay:.84s}
+.hero .hero-portrait{
+ opacity:0;
+ animation:karawan-portrait-reveal 1.25s cubic-bezier(.18,.72,.2,1) .32s forwards;
+}
+.hero .portrait-frame{
+ position:relative;
+ isolation:isolate;
+ animation:karawan-glow-breathe 5.5s ease-in-out 1.7s infinite;
+}
+.hero .portrait-frame img{
+ transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .9s ease;
+}
+.hero .portrait-frame:hover img{
+ transform:scale(1.035);
+ filter:saturate(1.08) contrast(1.03);
+}
+.hero .hero-grid{
+ animation:karawan-grid-drift 9s ease-in-out 1.2s infinite alternate;
+}
+.hero .hero-scroll{
+ animation:karawan-rise-in .9s ease 1.05s both,karawan-soft-float 3.2s ease-in-out 2s infinite;
+}
+.hero .live-dot{animation:karawan-glow-breathe 2.4s ease-in-out infinite}
+@media(max-width:700px){
+ .hero .hero-portrait{animation-duration:1s}
+ .hero .hero-grid{animation-duration:12s}
+ .hero .portrait-frame{animation-duration:6.5s}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero .hero-copy>.eyebrow,
+ .hero .hero-index,
+ .hero .hero-copy h1,
+ .hero .hero-tagline,
+ .hero .hero-bottom,
+ .hero .hero-stats,
+ .hero .hero-portrait,
+ .hero .hero-scroll,
+ .hero .hero-grid,
+ .hero .portrait-frame,
+ .hero .live-dot{
+  opacity:1!important;
+  animation:none!important;
+  transform:none!important;
+  filter:none!important;
+  clip-path:none!important;
+ }
+ .hero .portrait-frame img{transition:none!important}
+}
