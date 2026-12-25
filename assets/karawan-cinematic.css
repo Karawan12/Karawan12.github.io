@@ -120,3 +120,31 @@ a{color:inherit;text-decoration:none}
 .skills-footnote{margin:18px 0 0;color:#828b99;font-size:8px;line-height:1.7}
 @media(max-width:950px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.skills-grid{grid-template-columns:1fr}.skills-card{min-height:0;padding:20px}.skills-card p{min-height:0}}
+
+
+/* Stronger section numbering, readable profile copy and recruiter message form */
+.section-kicker{display:flex;align-items:center;gap:13px;font-size:10px;letter-spacing:.12em}
+.section-kicker>span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:42px;padding:0 8px;border:1px solid rgba(53,89,232,.28);border-radius:8px;background:#edf1ff;color:#3559e8;font:700 20px/1 var(--mono);letter-spacing:-.06em;box-shadow:0 5px 16px rgba(53,89,232,.08)}
+.intro-text{max-width:690px}
+.intro-text p{font-size:clamp(13px,1.05vw,15px);line-height:1.95;color:#596476;margin:0 0 19px}
+.intro-text p.lead{font:600 clamp(17px,1.45vw,20px)/1.65 var(--display);color:#202a42;letter-spacing:-.02em;margin-bottom:22px}
+.direction-note{margin-top:28px;padding:18px 20px;border-left:3px solid var(--orange);background:#f1f3f8}
+.direction-note>span{font-size:9px;letter-spacing:.12em}
+.direction-note strong{font-size:16px}
+.direction-note small{font-size:12px;line-height:1.6}
+.message-form{margin-top:25px;padding:23px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(255,255,255,.065);display:flex;flex-direction:column;gap:9px}
+.message-form-heading{margin-bottom:7px}
+.message-form-heading>span{font:600 9px var(--mono);letter-spacing:.13em;color:#a9baff}
+.message-form-heading h3{font:600 25px/1.2 var(--display);margin:9px 0 6px;color:#fff}
+.message-form-heading p{font-size:12px;line-height:1.65;color:#c1c8d6;margin:0}
+.message-form label{font:600 10px var(--display);color:#e0e6f4;margin-top:5px}
+.message-form input:not([type="hidden"]):not(.form-honey),.message-form textarea{width:100%;padding:13px 14px;border:1px solid rgba(255,255,255,.2);border-radius:8px;background:rgba(12,19,35,.45);color:#fff;font:400 13px var(--display);outline:none;transition:border-color .2s,background .2s}
+.message-form input::placeholder,.message-form textarea::placeholder{color:#9da9bf}
+.message-form input:focus,.message-form textarea:focus{border-color:#a9baff;background:rgba(12,19,35,.65)}
+.message-form textarea{resize:vertical;min-height:125px;line-height:1.65}
+.message-form button{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:7px;padding:14px 17px;border:0;border-radius:8px;background:#a9baff;color:#202a42;font:700 13px var(--display);cursor:pointer;transition:transform .2s,background .2s}
+.message-form button:hover{transform:translateY(-2px);background:#c0ccff}
+.message-form button span{font-size:18px}
+.message-form .form-note{font-size:9px;line-height:1.6;color:#aebbd2;margin-top:3px}
+.form-honey{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;opacity:0!important}
+@media(max-width:760px){.section-kicker>span{min-width:43px;height:38px;font-size:18px}.intro-text p{font-size:14px}.intro-text p.lead{font-size:18px}.message-form{padding:18px}.message-form-heading h3{font-size:22px}}
