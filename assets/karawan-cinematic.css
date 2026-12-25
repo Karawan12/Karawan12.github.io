@@ -151,3 +151,96 @@ a{color:inherit;text-decoration:none}
 
 /* ENSAM Casablanca identity in the education timeline */
 .education-school-brand{display:block;margin-top:10px;width:155px;max-width:100%;line-height:0;background:#fff;border-radius:3px;overflow:hidden;}\n.education-school-brand img{display:block;width:100%;height:auto;object-fit:contain;}
+
+
+/* Cloud & Systems Engineering visual identity */
+:root{
+ --paper:#f1f6f9;
+ --white:#ffffff;
+ --ink:#102a43;
+ --muted:#526579;
+ --line:#d5e1e9;
+ --blue:#087ea4;
+ --blue-soft:#e2f1f6;
+ --orange:#0f9d91;
+ --navy:#102a43;
+}
+html,body{background:var(--paper);color:var(--ink)}
+::selection{background:#087ea4;color:#fff}
+.topbar{background:rgba(241,246,249,.94);border-bottom-color:#d5e1e9}
+.wordmark,.brand-name{color:#102a43}
+.brand-terminal{background:#102a43;color:#72d5e5;box-shadow:0 3px 12px rgba(16,42,67,.16)}
+.main-nav a{color:#526579}
+.main-nav .nav-contact{background:#087ea4;border-color:#087ea4}
+.main-nav .nav-contact:hover{background:#102a43}
+.hero{background:var(--paper);border-bottom-color:var(--line)}
+.hero-grid{background-image:linear-gradient(rgba(8,126,164,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(8,126,164,.075) 1px,transparent 1px)}
+.hero-intro,.intro-text p,.principles p,.section-heading>p,.focus-card p,.work-content p,.experience-main p,.credential-card p,.progress-credential p,.resume-copy>p{color:#526579}
+.hero h1 em,.section-heading h2 em,.intro-layout h2 em,.resume-copy h2 em,.contact-layout h2 em{color:#087ea4}
+.period,.live-dot,.hero-scroll span{color:#0f9d91}
+.live-dot{background:#0f9d91}
+.round-link{background:#087ea4}
+.round-link:hover{background:#0f9d91}
+.hero-stats strong{color:#102a43}
+.portrait-frame{background:#dceaf0;border-color:#fff;box-shadow:0 18px 55px rgba(16,42,67,.14)}
+.portrait-stamp{background:#087ea4;box-shadow:0 8px 25px rgba(8,126,164,.22)}
+.section-kicker,.eyebrow,.principles article>span,.focus-no,.work-meta,.experience-company,.experience-date span,.subgroup-title,.mini-credentials article>span,.progress-brand,.credential-bottom b,.education-year,.education-status,.resume-links b{color:#087ea4}
+.section-kicker>span{background:#e2f1f6;border-color:rgba(8,126,164,.24);color:#087ea4;box-shadow:0 5px 16px rgba(8,126,164,.08)}
+.direction-note{background:#e8f3f6;border-left-color:#0f9d91}
+.direction-note strong{color:#087ea4}
+.principles,.education-list,.experience-stack{border-color:var(--line)}
+.focus-card,.work-card,.credential-card,.mini-credentials article,.progress-credential,.resume-links a{background:#fff;border-color:#d5e1e9}
+.focus-card:hover,.work-card:hover,.credential-card:hover,.resume-links a:hover{border-color:#087ea4}
+.focus-card:after{border-color:rgba(8,126,164,.13)}
+.chip-list span{color:#34536b;border-color:#d5e1e9;background:#f4f8fa}
+.work-section,.credentials-section{background:#eaf2f6}
+.work-card{border-color:#d5e1e9}
+.work-art{background:#e1edf2}
+.art-network{background:radial-gradient(circle at 50% 50%,rgba(8,126,164,.17),transparent 48%),linear-gradient(145deg,#e7f3f7,#d7e9ef)}
+.network-lines{border-color:rgba(8,126,164,.38)}
+.network-lines:before,.network-lines:after{border-color:rgba(8,126,164,.3)}
+.network-lines i{background:#0f9d91;box-shadow:0 0 0 5px rgba(15,157,145,.12)}
+.network-lines b,.cloud-mark b{color:#087ea4}
+.art-windows{background:linear-gradient(145deg,#e0edf2,#d0e2e9)}
+.window-mark i{background:rgba(8,126,164,.72)}
+.art-linux{background:linear-gradient(145deg,#e1efec,#cfe4df)}
+.art-cloud{background:radial-gradient(circle at 50% 55%,rgba(15,157,145,.14),transparent 45%),linear-gradient(145deg,#e1f1f3,#d4e9ed)}
+.cloud-mark{border-color:rgba(8,126,164,.45)}
+.cloud-mark:before,.cloud-mark:after{border-color:rgba(8,126,164,.32)}
+.cloud-mark i{background:#0f9d91}
+.work-result{border-left-color:#0f9d91;background:#f1f6f9}
+.work-result strong,.experience-side strong{color:#102a43}
+.experience-card:hover{background:#f8fbfc}
+.company-logo{border-color:#d5e1e9;box-shadow:0 4px 14px rgba(16,42,67,.05)}
+.dbsys-logo .dbsys-mark{background:#087ea4}
+.credential-feature{background:#102a43}
+.credential-overline{color:#9ddbe7}
+.credential-count strong{color:#72d5e5}
+.credential-grid .credential-card{background:#fff}
+.credential-brand{color:#526579}
+.status-pill{border-color:#b8dce6;color:#087ea4}
+.education-list article:hover{background:#f8fbfc}
+.education-list p{color:#526579}
+.resume-links a:hover{border-color:#087ea4}
+.contact-section{background:#102a43}
+.contact-section .section-kicker{color:#72d5e5}
+.contact-layout h2 em{color:#72d5e5}
+.contact-orbit,.contact-orbit:before,.contact-orbit:after{border-color:rgba(114,213,229,.17)}
+.contact-arrow,.resume-links b{color:#72d5e5}
+.contact-icon{color:#a8e5ed}
+.email-card .contact-icon{background:#0f9d91}
+.message-form-heading>span{color:#72d5e5}
+.message-form button{background:#72d5e5;color:#102a43}
+.message-form button:hover{background:#a4e8ef}
+.message-form input:focus,.message-form textarea:focus{border-color:#72d5e5}
+.site-footer{color:#64798c}
+.site-footer>a:last-child{color:#087ea4}
+.skills-section{background:#edf4f7}
+.skills-card{border-color:#d5e1e9;box-shadow:0 8px 26px rgba(16,42,67,.035)}
+.skills-card:hover{border-color:#8ccbd9;box-shadow:0 14px 32px rgba(16,42,67,.08)}
+.skills-icon{background:#e2f1f6;color:#087ea4}
+.skills-card h3{color:#102a43}
+.skills-card p{color:#607487}
+.skills-tags span{border-color:#d5e1e9;background:#f5f9fb;color:#34536b}
+.skills-tags span:nth-child(3n+2){border-color:#c8e4eb;background:#eaf5f8}
+@media(max-width:700px){.main-nav{background:var(--paper);border-bottom-color:var(--line)}}
