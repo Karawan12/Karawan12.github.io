@@ -593,3 +593,28 @@ body{font-size:16px;line-height:1.72}
  .hero-index{font-size:.61rem}
  .hero h1{font-size:clamp(2.5rem,10vw,3.55rem)}
 }
+
+
+/* Main welcome headline and understated engineering tagline */
+.hero h1{
+ margin:8px 0 12px;
+ font-size:clamp(3.15rem,6.2vw,5.25rem);
+ line-height:1.02;
+ font-weight:820;
+ letter-spacing:-.055em;
+}
+.hero h1 em{color:#e6c98f;font-style:normal}
+.hero-tagline{
+ margin:0 0 24px;
+ color:#c1ccd5;
+ font-size:clamp(1.15rem,2vw,1.55rem);
+ line-height:1.45;
+ font-weight:450;
+ letter-spacing:-.02em;
+}
+.hero-tagline strong{color:#8bd9e5;font-weight:750}
+.portrait-stamp{display:none!important}
+@media(max-width:700px){
+ .hero h1{font-size:clamp(2.75rem,11vw,4rem)}
+ .hero-tagline{font-size:1.12rem;margin-bottom:20px}
+}
