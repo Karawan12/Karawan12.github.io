@@ -103,3 +103,20 @@ a{color:inherit;text-decoration:none}
 .dbsys-logo{min-width:142px;justify-content:center;padding:7px 12px;background:#fff}
 .dbsys-logo img{display:block;width:118px;height:30px;object-fit:contain}
 @media(max-width:470px){.dbsys-logo{min-width:130px}.dbsys-logo img{width:108px}}
+
+/* Technical skills and technologies section */
+.skills-section{background:#f7f8fa}
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.skills-card{position:relative;min-height:250px;padding:23px 21px;background:#fff;border:1px solid #dfe4ed;border-radius:12px;box-shadow:0 8px 26px rgba(32,42,66,.035);transition:transform .22s,border-color .22s,box-shadow .22s}
+.skills-card:hover{transform:translateY(-4px);border-color:#9eafea;box-shadow:0 14px 32px rgba(32,42,66,.08)}
+.skills-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#71809b;font:600 8px var(--mono);letter-spacing:.08em}
+.skills-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:10px;background:#edf1ff;color:#3559e8;font:20px var(--display)}
+.skills-card h3{font:650 20px/1.2 var(--display);letter-spacing:-.035em;color:#202a42;margin:20px 0 8px}
+.skills-card p{font-size:9px;line-height:1.8;color:#758092;min-height:34px;margin:0 0 17px}
+.skills-tags{display:flex;flex-wrap:wrap;gap:7px}
+.skills-tags span{display:inline-flex;align-items:center;gap:3px;padding:6px 9px;border:1px solid #e2e7f0;border-radius:6px;background:#f8f9fc;color:#34425e;font:500 8px var(--mono)}
+.skills-tags span:nth-child(3n+2){border-color:#d7e0ff;background:#f0f3ff}
+.skills-tags small{font:inherit;color:#8a93a3}
+.skills-footnote{margin:18px 0 0;color:#828b99;font-size:8px;line-height:1.7}
+@media(max-width:950px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills-grid{grid-template-columns:1fr}.skills-card{min-height:0;padding:20px}.skills-card p{min-height:0}}
