@@ -385,3 +385,51 @@ body{background:linear-gradient(180deg,#080e17 0%,#0b1420 48%,#080e17 100%)}
 .site-footer{background:#070d16;color:#8293a2;border-top:1px solid rgba(180,199,215,.12)}
 .site-footer>a:last-child{color:#9ce5ef}
 @media(max-width:700px){.main-nav{background:#0a1420;border-bottom-color:rgba(180,199,215,.14)}}
+
+
+/* Typography refinement: clearer reading and stronger title hierarchy */
+html{font-size:16px}
+body{font-size:16.5px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.hero h1{
+ font-size:clamp(3rem,6.2vw,5.4rem);
+ font-weight:850;
+ line-height:1.04;
+ letter-spacing:-.045em;
+}
+.hero h1 em{font-weight:850}
+.section-heading h2,.intro-layout h2,.resume-copy h2,.contact-layout h2{
+ font-size:clamp(2.15rem,3.7vw,3.35rem);
+ font-weight:800;
+ line-height:1.12;
+ letter-spacing:-.035em;
+ color:#e6c98f;
+}
+.section-heading h2 em,.intro-layout h2 em,.resume-copy h2 em,.contact-layout h2 em{
+ color:#8bd9e5;
+}
+.hero-intro,.intro-text p,.principles p,.section-heading>p,.focus-card p,
+.work-content p,.experience-main p,.credential-card p,.progress-credential p,
+.resume-copy>p,.education-list p,.skills-card p{
+ font-size:1.025rem;
+ line-height:1.8;
+}
+.focus-card h3,.work-content h3,.experience-main h3,.credential-card h3,
+.progress-credential h3,.skills-card h3{
+ font-size:1.2rem;
+ font-weight:750;
+ line-height:1.35;
+ letter-spacing:-.015em;
+ color:#f2f5f7;
+}
+.eyebrow,.section-kicker,.subgroup-title,.work-meta,.experience-company,
+.education-year,.education-status,.progress-brand{
+ font-weight:750;
+ letter-spacing:.09em;
+}
+.main-nav a{font-size:.94rem;font-weight:650}
+.chip-list span,.skills-tags span{font-size:.84rem;font-weight:600}
+@media(max-width:700px){
+ body{font-size:16px}
+ .hero h1{font-size:clamp(2.65rem,12vw,4rem)}
+ .section-heading h2,.intro-layout h2,.resume-copy h2,.contact-layout h2{font-size:clamp(2rem,9vw,2.65rem)}
+}
