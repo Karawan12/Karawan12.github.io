@@ -618,3 +618,10 @@ body{font-size:16px;line-height:1.72}
  .hero h1{font-size:clamp(2.75rem,11vw,4rem)}
  .hero-tagline{font-size:1.12rem;margin-bottom:20px}
 }
+
+
+/* Highlight the profile statement with the signature champagne accent */
+.intro-text .lead{
+ color:#e6c98f;
+ text-shadow:0 0 22px rgba(230,201,143,.13);
+}
