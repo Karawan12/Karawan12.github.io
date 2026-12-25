@@ -711,3 +711,81 @@ body{font-size:16px;line-height:1.72}
  }
  .hero .portrait-frame img{transition:none!important}
 }
+
+
+/* Scroll storytelling: depth, stagger and soft section transitions */
+.reveal{
+ opacity:0;
+ filter:blur(8px);
+ transform:translate3d(0,34px,0) scale(.985);
+ transition:
+  opacity .85s cubic-bezier(.2,.7,.2,1),
+  transform .85s cubic-bezier(.2,.7,.2,1),
+  filter .85s ease;
+ will-change:opacity,transform,filter;
+}
+.reveal.is-visible{
+ opacity:1;
+ filter:blur(0);
+ transform:translate3d(0,0,0) scale(1);
+}
+.section-shell{
+ position:relative;
+}
+.section-shell:not(.hero)::after{
+ content:"";
+ position:absolute;
+ left:8%;
+ right:8%;
+ bottom:-1px;
+ height:1px;
+ pointer-events:none;
+ background:linear-gradient(90deg,transparent,rgba(230,201,143,.42),rgba(114,213,229,.3),transparent);
+ transform:scaleX(.25);
+ transform-origin:center;
+ transition:transform 1.2s cubic-bezier(.2,.7,.2,1);
+}
+.section-shell:has(.reveal.is-visible)::after{transform:scaleX(1)}
+.focus-card.reveal,.work-card.reveal,.experience-card.reveal,
+.credential-card.reveal,.progress-credential.reveal,
+.principles article.reveal,.mini-credentials article.reveal,
+.education-list article.reveal,.resume-links a.reveal{
+ transform:translate3d(0,42px,0) scale(.975);
+ transition-duration:.9s;
+}
+.focus-card.reveal.is-visible,.work-card.reveal.is-visible,
+.experience-card.reveal.is-visible,.credential-card.reveal.is-visible,
+.progress-credential.reveal.is-visible,.principles article.reveal.is-visible,
+.mini-credentials article.reveal.is-visible,
+.education-list article.reveal.is-visible,.resume-links a.reveal.is-visible{
+ transform:translate3d(0,0,0) scale(1);
+}
+.focus-card,.work-card,.experience-card,.credential-card,.progress-credential{
+ transition:
+  transform .35s cubic-bezier(.2,.7,.2,1),
+  border-color .35s ease,
+  box-shadow .35s ease;
+}
+.focus-card:hover,.work-card:hover,.experience-card:hover,
+.credential-card:hover,.progress-credential:hover{
+ transform:translateY(-6px);
+}
+.section-kicker.reveal{transform:translate3d(-22px,0,0);transition-duration:.75s}
+.section-kicker.reveal.is-visible{transform:translate3d(0,0,0)}
+.section-heading.reveal,.intro-layout.reveal,.contact-layout.reveal{
+ transform:translate3d(0,38px,0);
+}
+.section-heading.reveal.is-visible,.intro-layout.reveal.is-visible,
+.contact-layout.reveal.is-visible{transform:translate3d(0,0,0)}
+@media(prefers-reduced-motion:reduce){
+ .reveal,.reveal.is-visible,.focus-card.reveal,.work-card.reveal,
+ .experience-card.reveal,.credential-card.reveal,.progress-credential.reveal,
+ .principles article.reveal,.mini-credentials article.reveal,
+ .education-list article.reveal,.resume-links a.reveal,
+ .section-kicker.reveal,.section-heading.reveal,.intro-layout.reveal,
+ .contact-layout.reveal{
+  opacity:1!important;filter:none!important;transform:none!important;
+  transition:none!important;will-change:auto!important;
+ }
+ .section-shell:not(.hero)::after{transform:none;transition:none}
+}
