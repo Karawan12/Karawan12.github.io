@@ -98,3 +98,8 @@ a{color:inherit;text-decoration:none}
 .safran-logo{min-width:132px;padding:7px 12px;background:#fff}
 .safran-logo img{display:block;width:112px;height:27px;object-fit:contain;object-position:left center}
 @media(max-width:470px){.safran-logo{min-width:124px}.safran-logo img{width:105px}}
+
+/* Official DBSys Services logo */
+.dbsys-logo{min-width:142px;justify-content:center;padding:7px 12px;background:#fff}
+.dbsys-logo img{display:block;width:118px;height:30px;object-fit:contain}
+@media(max-width:470px){.dbsys-logo{min-width:130px}.dbsys-logo img{width:108px}}
