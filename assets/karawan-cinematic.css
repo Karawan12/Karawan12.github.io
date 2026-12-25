@@ -272,11 +272,3 @@ html,body{background:var(--paper);color:var(--ink)}
  .portrait-frame:before{border-radius:12px}
  .portrait-stamp{right:4%;top:5%;width:62px;height:62px}
 }
-
-
-/* Luxury KARAWAN identity */
-.wordmark{display:flex;align-items:center;flex:0 0 auto;letter-spacing:normal;padding:0}
-.wordmark img{display:block;width:206px;height:auto;max-height:62px;object-fit:contain}
-.wordmark:hover{opacity:.88}
-@media(max-width:900px){.wordmark img{width:176px;max-height:58px}}
-@media(max-width:700px){.topbar{height:70px}.wordmark img{width:154px;max-height:54px}}
