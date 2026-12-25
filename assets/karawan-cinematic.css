@@ -86,3 +86,10 @@ a{color:inherit;text-decoration:none}
 .contact-copy strong{font:600 15px var(--display);overflow-wrap:anywhere;color:#fff}.contact-copy em{font-style:normal;font-size:10px;color:#b6c1d4}
 .contact-arrow{font-size:20px;font-weight:400;color:#a9baff}
 @media(max-width:760px){.experience-card{grid-template-columns:1fr;gap:15px;padding:23px 8px}.experience-date{flex-direction:row;align-items:center;justify-content:space-between}.experience-side{border-left:0;border-top:1px solid var(--line);padding:14px 0 0;min-height:65px}.experience-side strong{font-size:16px}.experience-arrow{right:2px;bottom:8px}.contact-layout{grid-template-columns:1fr;gap:30px}.contact-details a.contact-card{grid-template-columns:46px minmax(0,1fr) 18px;padding:13px}.contact-icon{width:42px;height:42px}.contact-copy strong{font-size:13px}}
+
+/* Linux-inspired personal brand */
+.wordmark{display:inline-flex;align-items:center;gap:9px;letter-spacing:0;color:var(--ink);white-space:nowrap}
+.brand-terminal{display:inline-grid;place-items:center;width:31px;height:27px;border-radius:7px;background:var(--navy);color:#a9baff;font:600 14px var(--mono);letter-spacing:-.1em;box-shadow:0 3px 10px rgba(32,42,66,.12)}
+.brand-name{font:700 15px var(--display);letter-spacing:.11em;color:var(--ink)}
+.site-footer .brand-terminal{width:27px;height:24px;font-size:12px}
+.site-footer .brand-name{font-size:12px}
