@@ -1051,3 +1051,24 @@ body{
  .cloud-network-mark{min-height:150px}
  .cloud-network-mark span{font-size:72px}
 }
+
+
+/* Compact Credly credentials link in the About section */
+.credly-cta{
+ display:inline-flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:28px;
+ margin-top:20px;
+ padding:11px 15px;
+ border:1px solid rgba(114,213,229,.42);
+ border-radius:5px;
+ color:#dcecf4;
+ background:rgba(114,213,229,.08);
+ text-decoration:none;
+ font:600 9px var(--mono);
+ letter-spacing:.09em;
+ transition:transform .2s ease,border-color .2s ease,background .2s ease;
+}
+.credly-cta b{font:500 16px var(--body);color:#8bd9e5}
+.credly-cta:hover{transform:translateY(-2px);border-color:#72d5e5;background:rgba(114,213,229,.16)}
