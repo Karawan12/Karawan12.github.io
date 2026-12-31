@@ -1156,3 +1156,23 @@ body{
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
 }
+
+/* Restore the original profile photo shape */
+.portrait-frame{
+ border:0!important;
+ outline:0!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:0 24px 70px rgba(0,0,0,.36),0 0 44px rgba(114,201,232,.11)!important;
+ transform:none!important;
+}
+.portrait-frame::before{display:none!important}
+.portrait-frame img{
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ border:0!important;
+ outline:0!important;
+ border-radius:2px!important;
+}
